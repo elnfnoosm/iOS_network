@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-27 23:30:10 UTC",
+  "checked_at": "2026-12-29 02:46:03 UTC",
   "upstream_repo": "blackmatrix7/ios_rule_script (master)",
   "upstream_last_commit": "2026-10-27T21:45:18Z",
-  "stale_days": 61,
+  "stale_days": 62,
   "downloaded": {
     "Reject-rule/Advertising.list": 793,
     "Reject-rule/Advertising_Domain.list": 290404,
